@@ -1,0 +1,25 @@
+{% extends "core/base.html" %}
+{% block title %}Student Registration{% endblock %}
+{% block content %}
+  <h2>Student Registration</h2>
+  <form method="post" novalidate>
+    {% csrf_token %}
+    <div class="mb-3">
+      {{ form.name.label_tag }} {{ form.name }}
+      {% if form.name.errors %}<div class="text-danger">{{ form.name.errors }}</div>{% endif %}
+    </div>
+    <div class="mb-3">
+      {{ form.email.label_tag }} {{ form.email }}
+      {% if form.email.errors %}<div class="text-danger">{{ form.email.errors }}</div>{% endif %}
+    </div>
+    <div class="mb-3">
+      {{ form.department.label_tag }} {{ form.department }}
+      {% if form.department.errors %}<div class="text-danger">{{ form.department.errors }}</div>{% endif %}
+    </div>
+    <div class="mb-3">
+      {{ form.course.label_tag }} {{ form.course }}
+      {% if form.course.errors %}<div class="text-danger">{{ form.course.errors }}</div>{% endif %}
+    </div>
+    <button class="btn btn-primary" type="submit">Register</button>
+  </form>
+{% endblock %}

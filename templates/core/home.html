@@ -1,0 +1,29 @@
+{% extends "core/base.html" %}
+{% block title %}Home - Django Workshop{% endblock %}
+{% block content %}
+  <div class="text-center">
+    <h1>Welcome to the Django Workshop App</h1>
+    <p class="lead">Manage Students, Teachers & Courses</p>
+  </div>
+
+  <div class="row mt-4">
+    <div class="col-md-4">
+      <div class="card text-center p-3">
+        <h5>Students</h5>
+        <p class="display-6">{{ student_count }}</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card text-center p-3">
+        <h5>Teachers</h5>
+        <p class="display-6">{{ teacher_count }}</p>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card text-center p-3">
+        <h5>Courses</h5>
+        <p class="display-6">{{ course_count }}</p>
+      </div>
+    </div>
+  </div>
+{% endblock %}
